@@ -1,4 +1,4 @@
-# backend-playground
+# ts-express-socketio-seed
 
 Minimal TypeScript + Express + Socket.IO server.
 
